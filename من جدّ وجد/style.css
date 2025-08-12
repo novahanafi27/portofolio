@@ -1,0 +1,59 @@
+/* Style umum */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;                 /* Pakai Flexbox */
+    justify-content: space-between; /* Logo di kiri, menu di kanan */
+    align-items: center;           /* Vertikal rata tengah */
+    padding: 15px 50px;            /* Spasi atas-bawah & kiri-kanan */
+    background-color: #0d0d0d;     /* Warna background navbar */
+    position: sticky;              /* Biar nempel saat scroll */
+    top: 0;
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+.logo span {
+    color: #8b5cf6; /* Ungu untuk aksen */
+}
+
+/* List menu */
+.nav-links {
+    list-style: none; /* Hilangkan bullet */
+    display: flex;    /* Menu horizontal */
+    gap: 20px;        /* Jarak antar menu */
+    margin: 0;
+    padding: 0;
+}
+
+/* Link menu */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b5cf6; /* Efek hover ungu */
+}
+
+/* Tombol Contact */
+.contact-btn {
+    background-color: #8b5cf6;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white;
+}
+.contact-btn:hover {
+    background-color: #6d28d9; /* Ungu lebih gelap saat hover */
+}
